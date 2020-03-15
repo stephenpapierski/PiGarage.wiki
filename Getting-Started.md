@@ -21,6 +21,7 @@ sudo raspi-config
     * Select country
     * Enter SSID (Network name)
     * Enter network password
+    * See [WiFi Setup](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md) for more advanced wireless options.
 1. Select “Finish”
 1. Configure DHCP IP Reservation (process varies per router)
     * This will ensure the IP of the device doesn’t change, which would cause the Hubitat driver to lose connection with the device.
